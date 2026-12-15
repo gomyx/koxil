@@ -1,0 +1,5 @@
+{
+  "name": "koxil",
+  "version": "0.1.0",
+  "description": "koxil - ptr match for DNS records, in TypeScript"
+}
